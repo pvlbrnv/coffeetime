@@ -1,47 +1,53 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CoffeeTime — кафе в центре Москвы</title>
-  <style>
-    body { font-family: Arial, sans-serif; margin:0; padding:0; background:#fdfcf7; color:#333; }
-    header { background:#4b2e2e; color:white; padding:20px; text-align:center; }
-    nav a { margin:0 10px; color:white; text-decoration:none; }
-    section { padding:40px; text-align:center; }
-    .menu { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px,1fr)); gap:20px; }
-    .card { background:white; padding:20px; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1); }
-    footer { background:#4b2e2e; color:white; text-align:center; padding:20px; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CoffeeTime — кафе в центре города</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Roboto',sans-serif;background:#fdfcf7;color:#333;}
+header{background:#4b2e2e;color:white;padding:30px;text-align:center;}
+header h1{margin:0;font-size:2.5em;}
+nav a{color:white;text-decoration:none;margin:0 10px;font-weight:700;}
+section{padding:40px;text-align:center;}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;}
+.card{background:white;padding:20px;border-radius:10px;box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+button{padding:10px 20px;border:none;border-radius:5px;background:#e07b00;color:white;font-weight:700;cursor:pointer;transition:0.3s;}
+button:hover{background:#c06500;}
+footer{background:#4b2e2e;color:white;text-align:center;padding:20px;}
+</style>
 </head>
 <body>
-  <header>
-    <h1>CoffeeTime</h1>
-    <p>Кафе в центре Москвы</p>
-    <nav>
-      <a href="#menu">Меню</a>
-      <a href="#contacts">Контакты</a>
-    </nav>
-  </header>
 
-  <section id="menu">
-    <h2>Наше меню</h2>
-    <div class="menu">
-      <div class="card"><h3>Капучино</h3><p>180 ₽</p></div>
-      <div class="card"><h3>Латте</h3><p>200 ₽</p></div>
-      <div class="card"><h3>Чизкейк</h3><p>250 ₽</p></div>
-      <div class="card"><h3>Эклер</h3><p>150 ₽</p></div>
-    </div>
-  </section>
+<header>
+<h1>CoffeeTime</h1>
+<p>Кафе в центре города</p>
+<nav>
+<a href="#menu">Меню</a>
+<a href="#contacts">Контакты</a>
+</nav>
+</header>
 
-  <section id="contacts">
-    <h2>Контакты</h2>
-    <p>г. Москва, ул. Пушкина, 1</p>
-    <p>Телефон: +7 (999) 123-45-67</p>
-  </section>
+<section id="menu">
+<h2>Меню</h2>
+<div class="menu">
+<div class="card"><h3>Капучино</h3><p>180 ₽</p></div>
+<div class="card"><h3>Латте</h3><p>200 ₽</p></div>
+<div class="card"><h3>Чизкейк</h3><p>250 ₽</p></div>
+<div class="card"><h3>Эклер</h3><p>150 ₽</p></div>
+</div>
+<button>Заказать стол</button>
+</section>
 
-  <footer>
-    <p>CoffeeTime © 2025</p>
-  </footer>
+<section id="contacts">
+<h2>Контакты</h2>
+<p>г. Москва, ул. Пушкина, 1</p>
+<p>Телефон: +7 (999) 123-45-67</p>
+</section>
+
+<footer>
+<p>CoffeeTime © 2025</p>
+</footer>
 </body>
 </html>
