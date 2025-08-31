@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CoffeeTime — кафе в центре Москвы</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; background:#fdfcf7; color:#333; }
+    header { background:#4b2e2e; color:white; padding:20px; text-align:center; }
+    nav a { margin:0 10px; color:white; text-decoration:none; }
+    section { padding:40px; text-align:center; }
+    .menu { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px,1fr)); gap:20px; }
+    .card { background:white; padding:20px; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1); }
+    footer { background:#4b2e2e; color:white; text-align:center; padding:20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CoffeeTime</h1>
+    <p>Кафе в центре Москвы</p>
+    <nav>
+      <a href="#menu">Меню</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <section id="menu">
+    <h2>Наше меню</h2>
+    <div class="menu">
+      <div class="card"><h3>Капучино</h3><p>180 ₽</p></div>
+      <div class="card"><h3>Латте</h3><p>200 ₽</p></div>
+      <div class="card"><h3>Чизкейк</h3><p>250 ₽</p></div>
+      <div class="card"><h3>Эклер</h3><p>150 ₽</p></div>
+    </div>
+  </section>
+
+  <section id="contacts">
+    <h2>Контакты</h2>
+    <p>г. Москва, ул. Пушкина, 1</p>
+    <p>Телефон: +7 (999) 123-45-67</p>
+  </section>
+
+  <footer>
+    <p>CoffeeTime © 2025</p>
+  </footer>
+</body>
+</html>
